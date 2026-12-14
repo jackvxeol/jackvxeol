@@ -14,7 +14,7 @@ Python · FastAPI · PyTorch · sentence-transformers · React · TypeScript · 
 
 ## Featured projects
 
-- [binance-futures-testnet-bot](https://github.com/jackvxeol/binance-futures-testnet-bot) — Binance USDT-M futures paper-trading bot for **testnet only** (BTCUSDT). EMA(9/21) crossover strategy, dry-run by default, stop-loss / take-profit, 1x leverage, hard-coded testnet endpoint so it can never touch mainnet.
+- [binance-futures-testnet-bot](https://github.com/jackvxeol/binance-futures-testnet-bot) — Binance USDT-M futures paper-trading bot for **testnet only** (BTCUSDT). SMA(7/25) crossover strategy, dry-run by default, stop-loss / take-profit, 1x leverage, hard-coded testnet endpoint so it can never touch mainnet.
 - [semantic-doc-search](https://github.com/jackvxeol/semantic-doc-search) — Semantic search over your own notes with `all-MiniLM-L6-v2` embeddings and cosine retrieval, served by FastAPI with a small web UI. No external API key needed.
 - [taskflow](https://github.com/jackvxeol/taskflow) — Full-stack task management app: FastAPI + React + TypeScript, JWT authentication, kanban board, Docker Compose.
 - [cifar10-image-classifier](https://github.com/jackvxeol/cifar10-image-classifier) — Small CNN image classifier on CIFAR-10 with PyTorch, trained on CPU (62.9% test accuracy).
